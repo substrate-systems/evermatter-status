@@ -1,4 +1,4 @@
-/* Exomem theme for Upptime's status site. Values from the locked tokens (dark): bg-base, bg-panel, fg-primary,
+/* Evermatter theme for Upptime's status site. Values from the locked tokens (dark): bg-base, bg-panel, fg-primary,
    exo-border-card, exo-amber, fg-secondary. Up is amber (it is live); degraded and down are told apart by words
    and by ink strength, never by hue alone. */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap");

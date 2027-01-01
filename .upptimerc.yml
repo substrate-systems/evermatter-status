@@ -5,7 +5,7 @@ skipGeneratingWebsite: true
 
 sites:
   - name: Website and sign-in
-    url: https://substratesystems.io/exomem
+    url: https://evermatter.ai/
     icon: https://status.substratesystems.io/favicon.svg
     expectedStatusCodes: [200]
     maxResponseTime: 5000
@@ -20,11 +20,11 @@ workflowSchedule:
 status-website:
   cname: status.substratesystems.io
   logoUrl: https://status.substratesystems.io/evermatter-wordmark-initial.png
-  logoHref: https://substratesystems.io/exomem
+  logoHref: https://evermatter.ai/
   name: Evermatter status
   favicon: https://status.substratesystems.io/favicon-32.png
   faviconSvg: https://status.substratesystems.io/favicon.svg
-  themeUrl: https://status.substratesystems.io/exomem-status.css
+  themeUrl: https://status.substratesystems.io/evermatter-status.css
   introTitle: Evermatter status
   introMessage: "Checks run every five minutes from outside our servers. GitHub Actions may delay a scheduled check. Missing measurements mean health is unknown."
   navbar:

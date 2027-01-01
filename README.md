@@ -8,7 +8,7 @@ The repository uses the Upptime 1.46.0 template under its original MIT license.
 
 | Service             | Public endpoint                      | Scope                      |
 | ------------------- | ------------------------------------ | -------------------------- |
-| Website and sign-in | `https://substratesystems.io/exomem` | The product website loads. |
+| Website and sign-in | `https://evermatter.ai/` | The product website loads. |
 
 The check requires HTTP 200.
 Checks of the sign-in service, each hosted Evermatter and sign-in emails return when their scheduled health jobs run in production. Each one must then return 200 only when its functional check succeeds.
@@ -50,7 +50,7 @@ For an upstream upgrade, compare the published package and its exact Git revisio
 Rebase the incident adapter, status words, motion preference, and history title onto the new source, then update the lockfile.
 Run the maintained export and inspect hostile incident content, ordinary Markdown, mixed status words, and unknown-health states.
 Check the phone layout, keyboard filter, reduced motion, and forced colors before release.
-Rollback by reverting the renderer change to the last reviewed safe revision and deploying “Exomem Pages”.
+Rollback by reverting the renderer change to the last reviewed safe revision and deploying “Evermatter Pages”.
 Do not restore the unsanitized upstream incident renderer as a rollback.
 
 ## Operation
@@ -60,13 +60,13 @@ The `assets/` directory holds the public brand files and dark theme. The wordmar
 Upptime owns these eight generated workflows: `graphs.yml`, `response-time.yml`, `setup.yml`, `site.yml`,
 `summary.yml`, `update-template.yml`, `updates.yml`, and `uptime.yml`.
 Regenerate them through the maintained template command after a configuration change; do not edit their files.
-The maintained template updater replaces only those named workflows, so `exomem-pages.yml` remains separate.
+The maintained template updater replaces only those named workflows, so `evermatter-pages.yml` remains separate.
 
 The `skipGeneratingWebsite: true` setting prevents the monitor from installing the upstream public renderer.
 The repository keeps “Setup CI” and “Static Site CI” disabled through GitHub workflow settings.
 Their files remain intact for template updates; neither workflow may publish the unsanitized renderer.
 The other six monitor workflows remain enabled.
-“Exomem Pages” builds this source for pull requests and deploys only `master` through GitHub Pages Actions.
+“Evermatter Pages” builds this source for pull requests and deploys only `master` through GitHub Pages Actions.
 It needs no npm account or package publication.
 
 Keep `master` as the default branch: the maintained renderer reads summary and graph files from that branch.
@@ -84,7 +84,7 @@ Do not add customer credentials or notification hooks.
 3. Run “Update Template CI” after configuration changes; expect all eight generated files and both disabled registrations to remain correct.
 4. Run “Uptime CI” after endpoint repairs; expect a real observation for each configured service.
 5. Read the latest workflow logs and history timestamps; expect evidence for every reported state.
-6. Run “Exomem Pages” from `master`; expect a deployed artifact from the reviewed renderer source.
+6. Run “Evermatter Pages” from `master`; expect a deployed artifact from the reviewed renderer source.
 7. Open the published site at desktop and phone widths; expect current data, working branding, and readable incident details.
 
 Live proof remains pending until the release confirms workflow permissions, real endpoint observations, Pages, DNS, HTTPS, public assets, and incident deep links.
