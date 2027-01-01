@@ -1,4 +1,4 @@
-name: Exomem Pages
+name: Evermatter Pages
 
 on:
   push:
@@ -7,20 +7,20 @@ on:
       - .upptimerc.yml
       - assets/**
       - renderer/**
-      - .github/workflows/exomem-pages.yml
+      - .github/workflows/evermatter-pages.yml
   pull_request:
     paths:
       - .upptimerc.yml
       - assets/**
       - renderer/**
-      - .github/workflows/exomem-pages.yml
+      - .github/workflows/evermatter-pages.yml
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: exomem-pages-${{ github.ref }}
+  group: evermatter-pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
